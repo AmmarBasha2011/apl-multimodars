@@ -1,0 +1,20 @@
+{
+  "name": "multimodars",
+  "package": "multimodars",
+  "version": "1.0.0",
+  "title": "مكتبة multimodars — مكتبة multimodars للغة APL للغة APL",
+  "description": "مكتبة multimodars للغة APL. كلمات عربية للغة APL تلف حزمة multimodars.",
+  "entry": "multimodars_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "multimodars"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "multimodars"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-multimodars"
+}
