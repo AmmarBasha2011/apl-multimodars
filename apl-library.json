@@ -3,7 +3,7 @@
  "package": "multimodars",
  "version": "1.0.0",
  "title": "مكتبة multimodars للغة APL",
- "description": "مكتبة multimodars للغة APL. كلمات عربية للغة APL تلف حزمة multimodars.",
+ "description": "دمج صور القلب متعددة الأنماط بأسماء عربية: بناء شبكة الجدار وإصلاحها.",
  "entry": "multimodars_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
